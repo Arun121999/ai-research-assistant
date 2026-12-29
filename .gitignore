@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Generated databases
+chroma_db/
+pdf_chroma_db/
+*.sqlite3
+
+# Uploaded documents and generated data
+data/*
+!data/.gitkeep
+
+# Testing and logs
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
