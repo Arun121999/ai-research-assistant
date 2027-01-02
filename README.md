@@ -4,6 +4,10 @@ A local AI-powered research assistant that uses **Retrieval-Augmented Generation
 
 The application combines local Large Language Models (LLMs), semantic search, text embeddings and ChromaDB to retrieve relevant information and generate context-grounded answers with source and page references.
 
+## Architecture
+
+![AI Research Assistant - RAG Architecture](docs/images/rag-architecture.png)
+
 
 **Project Status:** Core RAG pipeline implemented. API and UI enhancements planned.
 
@@ -19,12 +23,6 @@ The application combines local Large Language Models (LLMs), semantic search, te
 - **Multi-document Support:** Ingest and search multiple PDF documents through one reusable pipeline.
 - **Cross-document Question Answering:** Answer questions using information retrieved from different documents.
 - **Evaluation Framework:** Evaluate retrieval, answer keyword coverage and correct abstention.
-
-## Architecture
-
-The project follows this RAG workflow:
-
-![AI Research Assistant - RAG Architecture](docs/images/rag-architecture.png)
 
 
 ## Technology Stack
