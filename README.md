@@ -24,11 +24,8 @@ The application combines local Large Language Models (LLMs), semantic search, te
 
 The project follows this RAG workflow:
 
-```text
-
 ![AI Research Assistant - RAG Architecture](docs/images/rag-architecture.png)
 
-```
 
 ## Technology Stack
 
